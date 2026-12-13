@@ -5,7 +5,7 @@ Zbierasz glukozę, dzielisz się, przejmujesz plazmidy i walczysz antybiotykami 
 Przetrwaj kolejne pasaże: bakteriofagi, komórki odpornościowe, bossów, biofilmy, szok cieplny i barwienie metodą Grama.
 Po drodze odblokowujesz encyklopedię mikrobiologiczną ze źródłami.
 
-###https://nonahex-4.github.io/gram-survivor/
+https://nonahex-4.github.io/gram-survivor/
 
 <img width="1470" height="814" alt="image" src="https://github.com/user-attachments/assets/49f2dcc6-e38d-4bbe-bb33-e93b4554c3d6" />
 
